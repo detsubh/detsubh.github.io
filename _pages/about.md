@@ -25,6 +25,7 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
 I am a final year MS student in Artificial Intelligence at Northeastern University (Boston Campus). Broadly, I am interested in computer vision and deep learning. Specifically, I focus on studying how vision generative models perceive and understand the world.
 
 Before my master's I worked as a software manager at ICICI bank (Techonology group) in Mumbai, India. I also interned in the data science group at [Udaan.com](https://udaan.com/) mentored by [Pranjal Singh](https://www.linkedin.com/in/pranjalsingh/).
