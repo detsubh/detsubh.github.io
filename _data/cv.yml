@@ -1,5 +1,5 @@
 cv:
-  name: Tuhin Subhra De 
+  name: Tuhin Subhra De
   label: Graduate Student
   email: tuhinsubhrade069@gmail.com
   image: "assets/img/2.jpg"
@@ -30,7 +30,6 @@ cv:
         score: 4.0/4.0
         courses: "Deep Learning, Algorithms, Foundations of Artificial Intelligence"
         highlights:
-
 
       - institution: Indian Institute of Technology, Kharagpur
         location: Mumbai, India
