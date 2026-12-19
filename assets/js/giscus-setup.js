@@ -18,7 +18,7 @@ function determineGiscusTheme() {
 
   let giscusAttributes = {
     src: "https://giscus.app/client.js",
-    "data-repo": "Gituhin/gituhin.github.io",
+    "data-repo": "detsubh/detsubh.github.io",
     "data-repo-id": "",
     "data-category": "Comments",
     "data-category-id": "",
