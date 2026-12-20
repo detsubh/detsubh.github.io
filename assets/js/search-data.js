@@ -455,7 +455,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%64%65.%74@%6E%6F%72%74%68%65%61%73%74%65%72%6E.%65%64%75", "_blank");
+          window.open("mailto:%74%75%68%69%6E%73%75%62%68%72%61%64%65%30%36%39@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-linkedin',
@@ -469,14 +469,14 @@ ninja.data = [{
         title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://github.com/Gituhin", "_blank");
+          window.open("https://github.com/detsubh", "_blank");
         },
       },{
         id: 'social-x',
         title: 'X',
         section: 'Socials',
         handler: () => {
-          window.open("https://twitter.com/tuhinsde", "_blank");
+          window.open("https://twitter.com/detsubh", "_blank");
         },
       },{
         id: 'social-scholar',
