@@ -9,7 +9,14 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-cv",
+  },{id: "nav-publications",
+          title: "publications",
+          description: "Research works till now",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-cv",
           title: "CV",
           description: "Descriptive information about me.",
           section: "Navigation",
@@ -384,16 +391,17 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+            },},{id: "news-graduated-from-iit-kharagpur",
+          title: 'Graduated from IIT Kharagpur 🎓',
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
+          section: "News",},{id: "news-joined-icic-bank-as-software-manager",
+          title: 'Joined ICIC Bank as Software Manager.',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+          section: "News",},{id: "news-left-icici-bank",
+          title: 'Left ICICI Bank.',
+          description: "",
+          section: "News",},{id: "news-started-my-masters-at-northeastern-university",
+          title: 'Started my masters at Northeastern university.',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
